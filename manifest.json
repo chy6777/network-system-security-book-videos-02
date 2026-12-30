@@ -1,0 +1,131 @@
+{
+  "project": "网络系统安全离线教材（多仓库分发）",
+  "owner": "chy6777",
+  "branch": "main",
+  "main_repo": "network-system-security-book",
+  "part_size_bytes": 47185920,
+  "total_source_files": 513,
+  "total_source_bytes": 1579289514,
+  "repositories": {
+    "network-system-security-book": {
+      "url": "https://github.com/chy6777/network-system-security-book",
+      "description": "《网络系统安全》离线图文教材主项目：全文/章节/习题/插图，附多仓库下载、单文件下载与大文件分片合并脚本（仅供个人学习，版权归原作者与出版社所有）",
+      "payload_files": 488,
+      "source_bytes": 90645674
+    },
+    "network-system-security-book-videos-01": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-01",
+      "description": "《网络系统安全》配套视频离线备份（第 1/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 371096763
+    },
+    "network-system-security-book-videos-02": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-02",
+      "description": "《网络系统安全》配套视频离线备份（第 2/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 8,
+      "source_bytes": 373376436
+    },
+    "network-system-security-book-videos-03": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-03",
+      "description": "《网络系统安全》配套视频离线备份（第 3/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 5,
+      "source_bytes": 370921363
+    },
+    "network-system-security-book-videos-04": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-04",
+      "description": "《网络系统安全》配套视频离线备份（第 4/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 373249278
+    }
+  },
+  "files": [
+    {
+      "path": "assets/videos/01-视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介.mp4",
+      "size": 47321493,
+      "sha256": "c168bf475d7420d73efb6be074741c94aa05b00d2c03428cccf067e05aa51a95",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/01-视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介.mp4.part001",
+        "payload/assets/videos/01-视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介.mp4.part002"
+      ],
+      "part_sha256": [
+        "bba95f86707c6ad52db2fd25295441887358a602793c5de3a4fadbca5189f499",
+        "dce7af26c9e8325aa9fb49a5f1fca86bf8fa84c0b26df7bae904ca3dc213feec"
+      ]
+    },
+    {
+      "path": "assets/videos/05-视频1-3-WPDRRC模型六大环节的逻辑关系演示动画-视频1-3-WPDRRC.mp4",
+      "size": 3070411,
+      "sha256": "36ec6a51ef047c4cbd3e706ed82f1c448ea267b3d133aee0f77ec765ad074f0a",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/05-视频1-3-WPDRRC模型六大环节的逻辑关系演示动画-视频1-3-WPDRRC.mp4"
+    },
+    {
+      "path": "assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4",
+      "size": 279590321,
+      "sha256": "c6d9ca6dc146e3a216dfa9698a3a99a00b3f4e164191d3346ce36ee3d593202e",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part001",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part002",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part003",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part004",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part005",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part006"
+      ],
+      "part_sha256": [
+        "86626f62ad949c2b16e81457f45e632c24b900ca1df55e9098be3340856b9fbd",
+        "a555bebefbe251e92fb864f06647eed502f726dc9eed8e09dae3cd304eb8fcf1",
+        "7344a8d2b6cd09e01637e9e701776a4dc615db32bbce59629fb454a23c259fc3",
+        "abc927e84a9bdebad9e795d25b008f26100eb5fe40b7784581b2f8198505100c",
+        "f985715a3a01b8a3c5a8ad94cd361ccf3be9e74cd68a97757db3782fb458672f",
+        "28e9aa8b0c1aa0be4b6cd4d8223a10959c6d3dbf72750d14dc1481fc269d4a16"
+      ]
+    },
+    {
+      "path": "assets/videos/14-视频4-6-路由欺骗攻击示例动画-视频4-6-路由欺骗攻击示例动画.mp4",
+      "size": 4228312,
+      "sha256": "96e7a6d1e109c1b5c25d2010760bc6f7b28f2754883941fbc810647e3a3ff70f",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/14-视频4-6-路由欺骗攻击示例动画-视频4-6-路由欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/15-视频5-1-IKE建立安全关联的过程动画-视频5-1-IKE建立安全关联的过程动.mp4",
+      "size": 5572287,
+      "sha256": "5757bd7a5aaf629c719f2bf241f34f648ef22d765d7bd948fce57a29dcba08c9",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/15-视频5-1-IKE建立安全关联的过程动画-视频5-1-IKE建立安全关联的过程动.mp4"
+    },
+    {
+      "path": "assets/videos/18-视频6-1-IEEE-802.1X认证过程动画-视频6-1-IEEE-802.1.mp4",
+      "size": 12935851,
+      "sha256": "6168f90f3bba87a42fcedc03da71598bd0d873253f76866eb616e71adcbe7549",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/18-视频6-1-IEEE-802.1X认证过程动画-视频6-1-IEEE-802.1.mp4"
+    },
+    {
+      "path": "assets/videos/19-视频6-2-Portal认证过程动画-视频6-2-Portal认证过程动画.mp4",
+      "size": 10604281,
+      "sha256": "fb1b3803291ccf302f72998464491d6af19247c92a78dbf0d641e806843c9a96",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/19-视频6-2-Portal认证过程动画-视频6-2-Portal认证过程动画.mp4"
+    },
+    {
+      "path": "assets/videos/24-视频9-2-钓鱼邮件剧本流程演示动画-视频9-2-钓鱼邮件剧本流程演示动画.mp4",
+      "size": 10053480,
+      "sha256": "e2a2c04159c69938a2556538d29429137941a72b7f77cb54d59daecea54d163d",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/24-视频9-2-钓鱼邮件剧本流程演示动画-视频9-2-钓鱼邮件剧本流程演示动画.mp4"
+    }
+  ]
+}
